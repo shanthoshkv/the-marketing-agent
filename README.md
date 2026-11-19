@@ -1,6 +1,18 @@
 # India Marketing
 
-A Claude Code plugin, and a portable agent skill, for marketing to Indian audiences and Indian companies. It covers brand, product, performance, video, creators, content, B2B, and idea work.
+Claude Code plugin and portable agent skill for marketing to Indian audiences and Indian companies.
+
+![demo](docs/demo.gif)
+
+```
+/plugin marketplace add shanthoshkv/the-marketing-agent
+/plugin install india-marketing@the-marketing-agent
+```
+
+Then restart Claude Code.
+
+It covers brand, product, performance, video, creators, content, B2B, and idea work.
+
 
 It will not invent a recipe, a delivery area, a cure, or a rate card to make the brief feel finished.
 
